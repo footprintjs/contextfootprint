@@ -1,5 +1,7 @@
 # ContextFootprint
 
+Finds contradictions between facts before or after a model call. It does not build the context.
+
 Pure assertion identity and conflict comparison, extracted from [AgentFootprint](https://github.com/footprintjs/agentfootprint)'s existing context-integrity algebra. A small, synchronous library with zero runtime dependencies and ESM, CommonJS and TypeScript entry points. The 0.x API is intentionally narrow.
 
 [Install and example](#try-it) · [Public API](#public-api) · [Evidence and policy boundaries](#evidence-and-policy-boundaries)
